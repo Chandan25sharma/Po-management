@@ -44,7 +44,7 @@
     "eslint-config-next": "^15.5.0",
     "framer-motion": "^10.16.16",
     "jsonwebtoken": "^9.0.2",
-    "mongoose": "^8.0.0",
+    "mongoose": "^8.24.14",
     "react-chartjs-2": "^5.2.0",
     "react-hook-form": "^7.48.2",
     "ts-node": "^10.9.1",
